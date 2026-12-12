@@ -35,6 +35,9 @@ Include three things:
 
 Questions and objections without proposed wording are welcome too.
 
+A pull request is welcome once an issue has settled the wording. Changes reach the
+`main` branch through pull requests only.
+
 ## How versions work
 
 The version uses two numbers, MAJOR.MINOR.
