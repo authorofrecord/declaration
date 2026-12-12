@@ -42,11 +42,19 @@ The version uses two numbers, MAJOR.MINOR.
 - **MAJOR** changes when a clause changes meaning. Adopters read the new text and
   decide again.
 - **MINOR** changes when wording is clarified and no obligation changes.
-- **0.x** versions are drafts, and their text can change. Version 1.0 will be the
-  first fixed text.
+- **0.x** versions are drafts. The wording is still being worked out, and version 1.0
+  will be the first stable text.
 
-Each version keeps a permanent address under `version/<major>/<minor>/`. A version
-numbered 1.0 or higher is never edited after publication.
+Every version is a fixed text, drafts included. A released version is never edited.
+Any change to the wording is released under a new number, so a copy that says
+"Version 0.1" always means the same words.
+
+Each version keeps a permanent address under `version/<major>/<minor>/`. Each release
+has a tag, such as `v0.1`, and notes on what changed. Watch the repository's releases to
+hear about new versions.
+
+Accepted changes collect on the `main` branch and go out together in the next release.
+The text on `main` can therefore be ahead of the newest released version.
 
 ## The format
 
