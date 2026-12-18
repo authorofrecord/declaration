@@ -14,13 +14,18 @@ refuses to delete or move one.
 4. In that file, set the version line and the canonical address to the new number.
 5. In `badge.svg`, set the version text, the `title`, and the `aria-label`.
 6. Update the "Current version" line in `README.md`.
-7. Check the text: plain text, lines within 78 columns, no change to any older folder.
-8. Open a pull request. Link the issues it resolves, then merge it.
-9. Tag the merge commit `v<major>.<minor>` and push the tag. Check the commit first,
-   since the tag cannot be moved afterwards.
-10. Publish a GitHub release for the tag. In the notes, list each wording change and
-    the reason for it.
-11. Deploy the website so it serves the new version.
+7. In `CHANGELOG.md`, list each major change under `[Unreleased]`, grouped as
+   Added, Changed, or Removed.
+8. Check the text: plain text, lines within 78 columns, no change to any older folder.
+9. Open a pull request. Link the issues it resolves.
+10. Before merging, rename `[Unreleased]` in `CHANGELOG.md` to
+    `[<major>.<minor>] - <YYYY-MM-DD>`, add an empty `[Unreleased]` section above it,
+    and update the comparison links at the bottom. Then merge.
+11. Tag the merge commit `v<major>.<minor>` and push the tag. Check the commit first,
+    since the tag cannot be moved afterwards.
+12. Publish a GitHub release for the tag. Copy the version's `CHANGELOG.md` entry into
+    the notes, and add the reason for each wording change.
+13. Deploy the website so it serves the new version.
 
 ## Rules
 
