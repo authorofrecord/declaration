@@ -54,7 +54,7 @@ Any change to the wording is released under a new number, so a copy that says
 
 Each version keeps a permanent address under `version/<major>/<minor>/`. Each release
 has a tag, such as `v0.1`, and notes on what changed. [CHANGELOG.md](CHANGELOG.md)
-lists the major changes in every version. Watch the repository's releases to
+lists what changed in every version and why. Watch the repository's releases to
 hear about new versions.
 
 Accepted changes collect on the `main` branch and go out together in the next release.

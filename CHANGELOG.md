@@ -1,31 +1,58 @@
 # Changelog
 
-This file lists the major changes to the text of the Author of Record Declaration in
-each version. The format follows [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/).
+This file lists the changes in each version of the Author of Record Declaration, and
+the reason for each change to the text. The format follows [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/).
 Version numbers follow the MAJOR.MINOR scheme in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## [Unreleased]
 
 Version 0.2 (draft), in `version/0/2/`.
 
+Version 0.2 clarifies the declaration's legal effect after a legal review. It removes
+an undefined quality standard, ties the Author's responsibility to the Software's
+license, and states that the publisher of the text has no role in any adopter's
+software.
+
+### Removed
+
+- DISCLOSURE: removed "applies professional software development practices".
+  "Professional" is undefined, and an undefined standard leaves room to dispute what
+  the Author promised. The six declarations already describe the practice in concrete
+  terms.
+
 ### Changed
 
-- DISCLOSURE: the Author directs the work, reviews the deliverables, and answers for
-  the result. The clause no longer says the Author applies professional software
-  development practices.
-- Clause 6: the Author's responsibility applies under the terms of the Software's
-  license.
-- ACCOUNTABILITY: readers hold the Author to this declaration, in place of the
-  standard of professionally engineered software.
-- SCOPE: the declaration states the Author's practice, not a promise about the
-  quality, fitness, or behavior of the Software. It creates no rights or remedies
-  beyond those in the Software's license.
+- ACCOUNTABILITY: "hold the Software to the standard of any professionally engineered
+  software" became "hold the Author to this declaration".
+  The old sentence invited readers to apply an outside quality standard that nobody
+  defined. That reads close to a quality warranty. Readers now measure the Author
+  against the statements in the declaration, which is its purpose.
+- Point 6: added "under the terms of the Software's license".
+  "The Author answers for the defects…" was unlimited, while software licenses
+  usually cap liability. Without the qualifier, the declaration could be read to widen
+  what the license limits. Responsibility stays with the Author, within the license
+  the Author chose.
+- Version line and canonical address set to 0.2.
+- README.md: the intro now says a named author "directs the work, reviews it, and
+  answers for the result", without "professional". The current version, download
+  command, and badge now point to 0.2.
+- CONTRIBUTING.md: the core principle now reads "directs the work, understands it, and
+  answers for the result", matching the declaration.
 
 ### Added
 
-- ABOUT THIS TEXT: GXP Software Solutions, LLC publishes the text only. It does not
-  endorse, certify, authorize, or verify any Software or Author, and adopting the
-  declaration creates no relationship with the company.
+- SCOPE: added that the declaration states practice, not a promise about quality,
+  fitness, or behavior, and creates no rights or remedies beyond the Software's
+  license.
+  Version 0.1 only said the declaration "is not a warranty". Version 0.2 also says
+  what it is: a description of how the Software is built. It adds no legal claims, so
+  the license remains the only source of warranty and liability terms.
+- ABOUT THIS TEXT: added that GXP Software Solutions, LLC publishes the text only and
+  does not endorse, certify, authorize, or verify any Software or Author. Adopting the
+  declaration creates no relationship with GXP.
+  A standard text from a named publisher could be read as that publisher vouching for
+  adopters. This sentence rules that out.
+- `version/0/2/badge.svg`: a new badge for 0.2.
 
 ## [0.1] - 2026-12-12
 

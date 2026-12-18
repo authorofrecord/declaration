@@ -9,9 +9,8 @@ it, and answers for the result.
 - [Why it exists](https://authorofrecord.org/why/)
 
 Version 0.2 is a draft. Every version is a fixed text, and a change to the wording is
-released under a new number. [CHANGELOG.md](CHANGELOG.md) lists the major changes in
-each version, and [releases](https://github.com/authorofrecord/declaration/releases)
-give the reasons.
+released under a new number. [CHANGELOG.md](CHANGELOG.md) lists what changed in each
+version and why.
 
 ## Adopt it
 
@@ -49,7 +48,7 @@ versions work. [RELEASING.md](RELEASING.md) lists the steps to release a version
 |---|---|
 | `version/<major>/<minor>/AUTHOR-OF-RECORD.txt` | The declaration text for one version. |
 | `version/<major>/<minor>/badge.svg` | The README badge for that version. |
-| `CHANGELOG.md` | The major changes in each version. |
+| `CHANGELOG.md` | The changes in each version, with reasons. |
 
 authorofrecord.org serves these files at the same paths.
 
