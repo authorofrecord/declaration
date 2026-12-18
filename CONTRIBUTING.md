@@ -5,9 +5,9 @@ proposed and discussed in the open, in this repository's issues.
 
 ## What will not change
 
-The core principle of the declaration is fixed. A human author builds the software with
-professional practices, understands it, and answers for the result. AI tools extend
-the author and do not replace the author's judgment or ownership.
+The core principle of the declaration is fixed. A human author directs the work,
+understands it, and answers for the result. AI tools extend the author and do not
+replace the author's judgment or ownership.
 
 A proposal that materially changes that principle is out of scope. That includes
 weakening the author's responsibility, removing the human from review or acceptance,
@@ -53,7 +53,8 @@ Any change to the wording is released under a new number, so a copy that says
 "Version 0.1" always means the same words.
 
 Each version keeps a permanent address under `version/<major>/<minor>/`. Each release
-has a tag, such as `v0.1`, and notes on what changed. Watch the repository's releases to
+has a tag, such as `v0.1`, and notes on what changed. [CHANGELOG.md](CHANGELOG.md)
+lists the major changes in every version. Watch the repository's releases to
 hear about new versions.
 
 Accepted changes collect on the `main` branch and go out together in the next release.
