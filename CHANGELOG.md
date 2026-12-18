@@ -6,6 +6,8 @@ Version numbers follow the MAJOR.MINOR scheme in [CONTRIBUTING.md](CONTRIBUTING.
 
 ## [Unreleased]
 
+## [0.2] - 2026-12-18
+
 Version 0.2 (draft), in `version/0/2/`.
 
 Version 0.2 clarifies the declaration's legal effect. It removes an undefined quality
@@ -61,5 +63,6 @@ Version 0.1 (draft), in `version/0/1/`.
 
 - First draft of the declaration.
 
-[Unreleased]: https://github.com/authorofrecord/declaration/compare/v0.1...HEAD
+[Unreleased]: https://github.com/authorofrecord/declaration/compare/v0.2...HEAD
+[0.2]: https://github.com/authorofrecord/declaration/compare/v0.1...v0.2
 [0.1]: https://github.com/authorofrecord/declaration/releases/tag/v0.1
