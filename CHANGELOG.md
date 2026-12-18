@@ -8,10 +8,9 @@ Version numbers follow the MAJOR.MINOR scheme in [CONTRIBUTING.md](CONTRIBUTING.
 
 Version 0.2 (draft), in `version/0/2/`.
 
-Version 0.2 clarifies the declaration's legal effect after a legal review. It removes
-an undefined quality standard, ties the Author's responsibility to the Software's
-license, and states that the publisher of the text has no role in any adopter's
-software.
+Version 0.2 clarifies the declaration's legal effect. It removes an undefined quality
+standard, ties the Author's responsibility to the Software's license, and states that
+the publisher of the text has no role in any adopter's software.
 
 ### Removed
 
